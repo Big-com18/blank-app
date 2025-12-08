@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="2705" dy="1704" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2437" dy="1543" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1069,16 +1069,6 @@
         <mxCell id="SyhHHpDhbIInNCpdvr7h-203" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;" value="User tidak bisa lanjut&#xa;karena stok varian ini 0" vertex="1">
           <mxGeometry height="67" width="182" x="-1490" y="1102" as="geometry" />
         </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-220" edge="1" parent="1" style="curved=1;endArrow=block;rounded=0;fontSize=8;" value="Cek Data Stok">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="305" y="-320" />
-              <mxPoint x="305" y="-290" />
-            </Array>
-            <mxPoint x="250" y="-320" as="sourcePoint" />
-            <mxPoint x="250" y="-290" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-224" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" value="&#xa;Tombol &quot;Masukkan&quot; jadi Abu-abu (Disabled)">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
@@ -1469,7 +1459,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-300" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Skenario 2&amp;nbsp;" vertex="1">
-          <mxGeometry height="30" width="60" x="363" y="-250" as="geometry" />
+          <mxGeometry height="30" width="60" x="365" y="-240" as="geometry" />
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-301" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" value="">
           <mxGeometry relative="1" as="geometry">
@@ -1485,24 +1475,34 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-303" edge="1" parent="1" style="curved=1;endArrow=block;rounded=0;fontSize=8;" value="Cek Data Stok (Local State: 5)">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="310" y="-190" />
-              <mxPoint x="310" y="-160" />
-            </Array>
-            <mxPoint x="255" y="-190" as="sourcePoint" />
-            <mxPoint x="255" y="-160" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-305" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="frame" vertex="1">
-          <mxGeometry height="280" width="950" x="-20" y="-370" as="geometry" />
-        </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-306" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" value="Memilih Variasi (Ukuran/Warna/Size)">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
             <mxPoint x="240" y="-80.62" as="sourcePoint" />
             <mxPoint x="50" y="-80.62" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-307" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-104" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="406" y="-320" />
+            </Array>
+            <mxPoint x="250" y="-320" as="sourcePoint" />
+            <mxPoint x="440" y="-320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-308" connectable="0" parent="SyhHHpDhbIInNCpdvr7h-307" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Mengirim query data produk&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0842" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-309" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" target="SyhHHpDhbIInNCpdvr7h-101" value="memberikan data produk jika 0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="-250.91" />
+            </Array>
+            <mxPoint x="840" y="-250.91" as="sourcePoint" />
+            <mxPoint x="520" y="-250.91" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
