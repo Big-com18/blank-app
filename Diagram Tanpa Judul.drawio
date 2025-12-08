@@ -1,11 +1,11 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="1475" dy="1985" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1171" dy="1292" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="SyhHHpDhbIInNCpdvr7h-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;" value="User (Pembeli)" vertex="1">
-          <mxGeometry height="2356" width="35" x="20" y="20" as="geometry" />
+          <mxGeometry height="2356" width="35" x="-20" y="20" as="geometry" />
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" value="Shopee App (UI)" vertex="1">
           <mxGeometry height="2356" width="150" x="398" y="20" as="geometry" />
@@ -512,7 +512,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-97" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Costumer" vertex="1">
-          <mxGeometry height="60" width="30" x="40" y="-750" as="geometry" />
+          <mxGeometry height="60" width="30" x="30" y="-860" as="geometry" />
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-98" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Database Product" vertex="1">
           <mxGeometry height="60" width="120" x="790" y="-860" as="geometry" />
@@ -549,6 +549,23 @@
             <mxPoint x="250" y="-750" as="sourcePoint" />
             <mxPoint x="250" y="-790" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-108" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="206" y="-710" />
+            </Array>
+            <mxPoint x="70" y="-710" as="sourcePoint" />
+            <mxPoint x="240" y="-710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-111" connectable="0" parent="SyhHHpDhbIInNCpdvr7h-108" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Ketik &quot;Nama Barang&quot; di Search Bar" vertex="1">
+          <mxGeometry relative="1" x="0.2291" y="2" as="geometry">
+            <mxPoint x="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-110" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="50" y="-780" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
