@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="2079" dy="1838" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1564" dy="1528" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -576,6 +576,7 @@
         <mxCell id="SyhHHpDhbIInNCpdvr7h-115" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-101" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-100" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
+              <mxPoint x="460" y="-700" />
               <mxPoint x="440" y="-690" />
               <mxPoint x="476" y="-710" />
             </Array>
@@ -591,11 +592,11 @@
         <mxCell id="SyhHHpDhbIInNCpdvr7h-117" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="560" y="-679.58" />
-              <mxPoint x="746" y="-690" />
+              <mxPoint x="560" y="-689.58" />
+              <mxPoint x="746" y="-700" />
             </Array>
-            <mxPoint x="520" y="-690" as="sourcePoint" />
-            <mxPoint x="840" y="-679.58" as="targetPoint" />
+            <mxPoint x="520" y="-700" as="sourcePoint" />
+            <mxPoint x="840" y="-689.58" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-118" connectable="0" parent="SyhHHpDhbIInNCpdvr7h-117" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Mengirimkan query nama barangnya&lt;/span&gt;" vertex="1">
@@ -603,13 +604,31 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-119" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" value="Memberikan List Produk">
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-119" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" value="Memberikan data list Produk">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="780" y="-630" />
             </Array>
             <mxPoint x="840" y="-630" as="sourcePoint" />
             <mxPoint x="520" y="-630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-121" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" value="Memberikan lis barangnya ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="-620" />
+            </Array>
+            <mxPoint x="510" y="-620" as="sourcePoint" />
+            <mxPoint x="250" y="-620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-122" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-101" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" value="Memberikan list barangnya ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="-590" />
+            </Array>
+            <mxPoint x="310" y="-590" as="sourcePoint" />
+            <mxPoint x="50" y="-590" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
