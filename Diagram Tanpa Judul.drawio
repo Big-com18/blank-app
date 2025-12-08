@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="2864" dy="1799" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3402" dy="2122" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1085,6 +1085,378 @@
             <mxPoint x="240" y="-260" as="sourcePoint" />
             <mxPoint x="40" y="-260" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-226" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;" value="User (Pembeli)" vertex="1">
+          <mxGeometry height="1964" width="35" x="20" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-227" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" value="Shopee App (Frontend)" vertex="1">
+          <mxGeometry height="1964" width="185" x="393" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-228" parent="SyhHHpDhbIInNCpdvr7h-227" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="736" width="10" x="92" y="1113" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-229" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" value="Backend Server" vertex="1">
+          <mxGeometry height="1964" width="150" x="743" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-230" parent="SyhHHpDhbIInNCpdvr7h-229" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="412" width="10" x="70" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-231" parent="SyhHHpDhbIInNCpdvr7h-229" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="54" width="10" x="70" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-232" parent="SyhHHpDhbIInNCpdvr7h-229" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="564" width="10" x="70" y="1167" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-233" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" value="Database" vertex="1">
+          <mxGeometry height="1964" width="150" x="1063" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-234" parent="SyhHHpDhbIInNCpdvr7h-233" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="44" width="10" x="70" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-235" parent="SyhHHpDhbIInNCpdvr7h-233" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="446" width="10" x="70" y="1221" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-236" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=30" value="alt" vertex="1">
+          <mxGeometry height="574" width="749" x="84" y="2739" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-237" parent="SyhHHpDhbIInNCpdvr7h-236" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="[DATA KOSONG (Barang Tidak Ada)]" vertex="1">
+          <mxGeometry height="20" width="719" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-238" parent="SyhHHpDhbIInNCpdvr7h-236" style="shape=line;dashed=1;whiteSpace=wrap;verticalAlign=top;labelPosition=center;verticalLabelPosition=middle;align=center;strokeColor=#B3B3B3;" value="[DATA ADA (Barang Ditemukan)]" vertex="1">
+          <mxGeometry height="3" width="749" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-239" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=30" value="alt" vertex="1">
+          <mxGeometry height="628" width="1069" x="84" y="3641" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-240" parent="SyhHHpDhbIInNCpdvr7h-239" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="[STOK HABIS (If Stock == 0)]" vertex="1">
+          <mxGeometry height="20" width="1039" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-241" parent="SyhHHpDhbIInNCpdvr7h-239" style="shape=line;dashed=1;whiteSpace=wrap;verticalAlign=top;labelPosition=center;verticalLabelPosition=middle;align=center;strokeColor=#B3B3B3;" value="[STOK TERSEDIA (Else Stock &gt; 0)]" vertex="1">
+          <mxGeometry height="3" width="1069" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-242" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-226" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-227" value="1. Input Keyword &quot;Sepatu Nike&quot;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="299" y="2557" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-243" parent="SyhHHpDhbIInNCpdvr7h-242" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-202.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-244" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-227" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-230" value="2. Request Search Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="662" y="2611" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-245" parent="SyhHHpDhbIInNCpdvr7h-244" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="2" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-172" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-246" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-230" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-234" value="3. Query SELECT * FROM Products...">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="989" y="2665" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-247" parent="SyhHHpDhbIInNCpdvr7h-246" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="3" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-165.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-248" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-233" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-230" value="4. Return Search Results">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="2719" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-249" parent="SyhHHpDhbIInNCpdvr7h-248" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="4" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="149.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-250" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-230" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-227" value="5. Response: [] (Array Kosong)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="663" y="2820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-251" parent="SyhHHpDhbIInNCpdvr7h-250" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="5" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="156" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-252" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-227" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-226" value="6. Tampilkan &quot;Produk tidak ditemukan&quot;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="2874" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-253" parent="SyhHHpDhbIInNCpdvr7h-252" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="6" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="186.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-254" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-230" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-227" value="5. Response: [List Produk JSON]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="663" y="3023" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-255" parent="SyhHHpDhbIInNCpdvr7h-254" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="7" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="156" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-256" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-227" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-226" value="6. Tampilkan Galeri Produk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="3077" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-257" parent="SyhHHpDhbIInNCpdvr7h-256" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="8" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="186.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-258" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-226" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-227" value="7. Klik Salah Satu Produk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297" y="3131" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-259" parent="SyhHHpDhbIInNCpdvr7h-258" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="9" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-200.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-260" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-227" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-231" value="8. Get Product Detail">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="662" y="3185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-261" parent="SyhHHpDhbIInNCpdvr7h-260" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="10" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-172" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-262" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-231" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-227" value="9. Return Detail (Stok, Varian)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="663" y="3239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-263" parent="SyhHHpDhbIInNCpdvr7h-262" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="11" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="156" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-264" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-227" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-226" value="10. Buka Halaman Produk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="3293" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-265" parent="SyhHHpDhbIInNCpdvr7h-264" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="12" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="186.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-266" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-226" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-227" value="11. Klik &quot;Beli / Keranjang&quot;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297" y="3405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-267" parent="SyhHHpDhbIInNCpdvr7h-266" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="13" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-200.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-268" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-227" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-226" value="12. Pop-up Pilih Varian (Warna/Size)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="3459" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-269" parent="SyhHHpDhbIInNCpdvr7h-268" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="14" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="186.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-270" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-226" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-228" value="13. Pilih &quot;Merah, Size 42&quot; &amp; Klik &quot;Masukan&quot;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297" y="3513" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-271" parent="SyhHHpDhbIInNCpdvr7h-270" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="15" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-200.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-272" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-228" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-232" value="14. POST AddToCart (ID, Varian, Qty)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="3567" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-273" parent="SyhHHpDhbIInNCpdvr7h-272" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="16" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-169.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-274" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-232" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-235" value="15. Cek Stok Real-time">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="989" y="3621" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-275" parent="SyhHHpDhbIInNCpdvr7h-274" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="17" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-165.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-276" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-235" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-232" value="16. Return: Stok Kosong">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="3722" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-277" parent="SyhHHpDhbIInNCpdvr7h-276" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="18" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="149.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-278" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-232" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-228" value="17. Response Error (400 Bad Request)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="666" y="3776" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-279" parent="SyhHHpDhbIInNCpdvr7h-278" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="19" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="153.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-280" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-228" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-226" value="18. Alert: &quot;Maaf, varian ini baru saja habis!&quot;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="3830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-281" parent="SyhHHpDhbIInNCpdvr7h-280" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="20" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="186.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-282" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-235" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-232" value="16. Return: Stok Aman">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="3979" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-283" parent="SyhHHpDhbIInNCpdvr7h-282" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="21" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="149.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-284" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-232" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-235" value="17. INSERT INTO Cart_Table">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="987" y="4033" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-285" parent="SyhHHpDhbIInNCpdvr7h-284" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="22" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-163.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-286" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-233" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-232" value="18. Insert Success">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="4087" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-287" parent="SyhHHpDhbIInNCpdvr7h-286" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="23" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="149.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-288" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-229" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-228" value="19. Response Success (200 OK)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="666" y="4141" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-289" parent="SyhHHpDhbIInNCpdvr7h-288" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="24" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="153.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-290" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-228" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-226" value="20. Animasi Masuk Keranjang">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="4195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-291" parent="SyhHHpDhbIInNCpdvr7h-290" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="25" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="186.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-292" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-228" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-226" value="21. Toast: &quot;Berhasil dimasukkan ke keranjang&quot;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="4249" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-293" parent="SyhHHpDhbIInNCpdvr7h-292" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="26" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="186.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-294" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;" value="LOGIKA 1: SEARCHING (Cari Barang)" vertex="1">
+          <mxGeometry height="48" width="1093" x="70" y="2475" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-295" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;" value="User berhenti atau cari kata lain" vertex="1">
+          <mxGeometry height="48" width="243" x="120" y="2894" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-296" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;" value="LOGIKA 2: ADD TO CART (Cek Stok)" vertex="1">
+          <mxGeometry height="48" width="1093" x="70" y="3323" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-297" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;" value="Gagal masuk keranjang" vertex="1">
+          <mxGeometry height="48" width="185" x="120" y="3850" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
