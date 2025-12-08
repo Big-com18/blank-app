@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="3402" dy="2122" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2662" dy="1677" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1457,6 +1457,9 @@
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-297" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;" value="Gagal masuk keranjang" vertex="1">
           <mxGeometry height="48" width="185" x="120" y="3850" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-298" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Skenario 1" vertex="1">
+          <mxGeometry height="30" width="60" x="363" y="-390" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
