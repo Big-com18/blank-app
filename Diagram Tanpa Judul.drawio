@@ -1,11 +1,11 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="2806" dy="1764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3175" dy="1985" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="SyhHHpDhbIInNCpdvr7h-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;" value="User (Pembeli)" vertex="1">
-          <mxGeometry height="2356" width="35" x="-20" y="20" as="geometry" />
+          <mxGeometry height="2356" width="35" x="-19" y="20" as="geometry" />
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" value="Shopee App (UI)" vertex="1">
           <mxGeometry height="2356" width="150" x="398" y="20" as="geometry" />
@@ -512,13 +512,13 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-97" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Costumer" vertex="1">
-          <mxGeometry height="60" width="30" x="30" y="-860" as="geometry" />
+          <mxGeometry height="60" width="30" x="33" y="-930" as="geometry" />
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-98" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Database Product" vertex="1">
-          <mxGeometry height="60" width="120" x="790" y="-860" as="geometry" />
+          <mxGeometry height="60" width="120" x="793" y="-930" as="geometry" />
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Interface Shopee" vertex="1">
-          <mxGeometry height="60" width="120" x="190" y="-860" as="geometry" />
+          <mxGeometry height="60" width="120" x="193" y="-930" as="geometry" />
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-100" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
           <mxGeometry height="680" width="10" x="510" y="-760" as="geometry" />
@@ -526,28 +526,28 @@
         <mxCell id="SyhHHpDhbIInNCpdvr7h-101" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
           <mxGeometry height="680" width="10" x="240" y="-760" as="geometry" />
         </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-103" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-101" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.417;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="SyhHHpDhbIInNCpdvr7h-99" value="">
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-103" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.417;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="SyhHHpDhbIInNCpdvr7h-99" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="270" y="-720" as="sourcePoint" />
-            <mxPoint x="320" y="-770" as="targetPoint" />
+            <mxPoint x="243.04000000000042" y="-830" as="sourcePoint" />
+            <mxPoint x="323" y="-840" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-104" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
           <mxGeometry height="680" width="10" x="840" y="-760" as="geometry" />
         </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-105" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-104" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" target="SyhHHpDhbIInNCpdvr7h-98" value="">
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-105" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" target="SyhHHpDhbIInNCpdvr7h-98" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="440" y="-670" as="sourcePoint" />
-            <mxPoint x="490" y="-720" as="targetPoint" />
+            <mxPoint x="843" y="-825" as="sourcePoint" />
+            <mxPoint x="493" y="-790" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-106" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Backend Shope" vertex="1">
-          <mxGeometry height="60" width="120" x="450" y="-860" as="geometry" />
+          <mxGeometry height="60" width="120" x="453" y="-930" as="geometry" />
         </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-107" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-100" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.541;entryY=1.048;entryDx=0;entryDy=0;entryPerimeter=0;" target="SyhHHpDhbIInNCpdvr7h-106" value="">
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-107" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.541;entryY=1.048;entryDx=0;entryDy=0;entryPerimeter=0;" target="SyhHHpDhbIInNCpdvr7h-106" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="250" y="-750" as="sourcePoint" />
-            <mxPoint x="250" y="-790" as="targetPoint" />
+            <mxPoint x="517.9200000000001" y="-830" as="sourcePoint" />
+            <mxPoint x="253" y="-860" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-108" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-110" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" value="">
@@ -567,10 +567,10 @@
         <mxCell id="SyhHHpDhbIInNCpdvr7h-110" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
           <mxGeometry height="690" width="10" x="40" y="-770" as="geometry" />
         </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-114" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-110" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" target="SyhHHpDhbIInNCpdvr7h-97" value="">
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-114" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" target="SyhHHpDhbIInNCpdvr7h-97" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-20" y="-730" as="sourcePoint" />
-            <mxPoint x="30" y="-780" as="targetPoint" />
+            <mxPoint x="48" y="-840" as="sourcePoint" />
+            <mxPoint x="33" y="-850" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-115" edge="1" parent="1" source="SyhHHpDhbIInNCpdvr7h-101" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="SyhHHpDhbIInNCpdvr7h-100" value="">
@@ -1532,7 +1532,13 @@
           <mxGeometry height="260" width="855" x="15" y="-370" as="geometry" />
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-314" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="frame" vertex="1">
-          <mxGeometry height="200" width="300" x="5" y="-580" as="geometry" />
+          <mxGeometry height="240" width="880" y="-660" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-315" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Skenario 1" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="-660" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-316" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Skenario 2&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="-570" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
