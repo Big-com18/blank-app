@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="3083" dy="1930" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2864" dy="1799" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1069,10 +1069,7 @@
         <mxCell id="SyhHHpDhbIInNCpdvr7h-203" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;" value="User tidak bisa lanjut&#xa;karena stok varian ini 0" vertex="1">
           <mxGeometry height="67" width="182" x="-1490" y="1102" as="geometry" />
         </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-219" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="frame" vertex="1">
-          <mxGeometry height="200" width="300" x="-1310" y="-320" as="geometry" />
-        </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-220" edge="1" parent="1" style="curved=1;endArrow=block;rounded=0;" value="15. Cek Data Stok (Local State: 0)">
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-220" edge="1" parent="1" style="curved=1;endArrow=block;rounded=0;fontSize=8;" value="Cek Data Stok">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="305" y="-320" />
@@ -1082,9 +1079,11 @@
             <mxPoint x="250" y="-290" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="SyhHHpDhbIInNCpdvr7h-221" parent="SyhHHpDhbIInNCpdvr7h-220" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="15" vertex="1">
-          <mxGeometry height="14" relative="1" width="14" as="geometry">
-            <mxPoint x="-57" y="-22" as="offset" />
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-224" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" value="&#xa;Tombol &quot;Masukkan&quot; jadi Abu-abu (Disabled)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="240" y="-260" as="sourcePoint" />
+            <mxPoint x="40" y="-260" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
