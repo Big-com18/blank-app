@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="1640" dy="1574" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1903" dy="1732" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -696,6 +696,27 @@
             <Array as="points" />
             <mxPoint x="240" y="-440" as="sourcePoint" />
             <mxPoint x="50" y="-440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-133" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="206" y="-390" />
+            </Array>
+            <mxPoint x="50" y="-390" as="sourcePoint" />
+            <mxPoint x="240" y="-390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-134" connectable="0" parent="SyhHHpDhbIInNCpdvr7h-133" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Klik add to cart&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0842" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-135" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" value="Memilih Variasi (Ukuran/Warna/Size)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="240" y="-349.89" as="sourcePoint" />
+            <mxPoint x="50" y="-349.89" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
