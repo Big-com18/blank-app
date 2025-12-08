@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="3543" dy="2207" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3402" dy="2122" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1068,6 +1068,66 @@
         </mxCell>
         <mxCell id="SyhHHpDhbIInNCpdvr7h-203" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;" value="User tidak bisa lanjut&#xa;karena stok varian ini 0" vertex="1">
           <mxGeometry height="67" width="182" x="-1490" y="1102" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-204" parent="1" style="html=1;shape=mxgraph.sysml.package;labelX=100;html=1;overflow=fill;strokeWidth=1;recursiveResize=0;" value="&lt;p style=&quot;margin:0px;margin-top:4px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;sd&lt;/b&gt;   Interaction1&lt;/p&gt;" vertex="1">
+          <mxGeometry height="320" width="350" x="-900" y="-420" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-205" parent="SyhHHpDhbIInNCpdvr7h-204" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;shape=rect;html=1;whiteSpace=wrap;align=center;" value="b1: Block1" vertex="1">
+          <mxGeometry height="30" width="80" x="30" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-206" parent="SyhHHpDhbIInNCpdvr7h-204" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;shape=rect;html=1;whiteSpace=wrap;align=center;" value="b2: Block2" vertex="1">
+          <mxGeometry height="30" width="80" x="140" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-207" parent="SyhHHpDhbIInNCpdvr7h-204" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;shape=rect;html=1;whiteSpace=wrap;align=center;" value="b3: Block3" vertex="1">
+          <mxGeometry height="30" width="80" x="250" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-208" parent="SyhHHpDhbIInNCpdvr7h-204" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;html=1;shape=mxgraph.sysml.package;labelX=35;fontStyle=1;align=left;verticalAlign=top;spacingLeft=5;spacingTop=-3;" value="alt" vertex="1">
+          <mxGeometry height="160" width="200" x="20" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-209" edge="1" parent="SyhHHpDhbIInNCpdvr7h-204" source="SyhHHpDhbIInNCpdvr7h-205" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;endArrow=none;html=1;edgeStyle=none;dashed=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-210" edge="1" parent="SyhHHpDhbIInNCpdvr7h-204" source="SyhHHpDhbIInNCpdvr7h-206" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;endArrow=none;html=1;edgeStyle=none;dashed=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-211" edge="1" parent="SyhHHpDhbIInNCpdvr7h-204" source="SyhHHpDhbIInNCpdvr7h-207" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;endArrow=none;html=1;edgeStyle=none;dashed=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-212" edge="1" parent="SyhHHpDhbIInNCpdvr7h-204" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;endArrow=none;html=1;edgeStyle=none;dashed=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="170" as="sourcePoint" />
+            <mxPoint x="20" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-213" edge="1" parent="SyhHHpDhbIInNCpdvr7h-204" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;endArrow=open;html=1;edgeStyle=none;verticalAlign=bottom;labelBackgroundColor=none;endSize=12;rounded=0;" value="[if x &lt; 10]">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="70" y="150" as="sourcePoint" />
+            <mxPoint x="180" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-214" connectable="0" parent="SyhHHpDhbIInNCpdvr7h-213" style="align=right;html=1;verticalAlign=bottom;labelBackgroundColor=none;" value="msg1" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-215" edge="1" parent="SyhHHpDhbIInNCpdvr7h-204" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;endArrow=open;html=1;edgeStyle=none;verticalAlign=bottom;labelBackgroundColor=none;align=right;endSize=12;rounded=0;" value="[else]">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="70" y="230" as="sourcePoint" />
+            <mxPoint x="180" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-216" connectable="0" parent="SyhHHpDhbIInNCpdvr7h-215" style="align=right;html=1;verticalAlign=bottom;labelBackgroundColor=none;" value="msg2" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SyhHHpDhbIInNCpdvr7h-217" edge="1" parent="SyhHHpDhbIInNCpdvr7h-204" style="strokeColor=inherit;fillColor=inherit;gradientColor=inherit;endArrow=open;html=1;edgeStyle=none;verticalAlign=bottom;labelBackgroundColor=none;endSize=12;rounded=0;" value="msg3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="290" as="sourcePoint" />
+            <mxPoint x="290" y="290" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
