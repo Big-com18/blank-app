@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
   <diagram name="Halaman-1" id="_GCrmjN_M_YdQMJAYQih">
-    <mxGraphModel dx="1772" dy="1653" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3308" dy="2576" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -694,8 +694,8 @@
         <mxCell id="SyhHHpDhbIInNCpdvr7h-132" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;fontSize=8;" value="Menampilkan data lengkap detail produk">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
-            <mxPoint x="240" y="-450" as="sourcePoint" />
-            <mxPoint x="50" y="-450" as="targetPoint" />
+            <mxPoint x="240" y="-440" as="sourcePoint" />
+            <mxPoint x="50" y="-440" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
